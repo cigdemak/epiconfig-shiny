@@ -1,0 +1,16 @@
+ref_data: hg38
+color_scheme: ./data/pbmc_color_scheme.csv
+paths:
+  model: ./data/lda_topics.rds
+  model_fit: ./data/model_topics.rds
+  cellmeta: ./data/cell_metadata.tsv
+  umap: ./data/UMAPcoordinates.tsv
+  vocab: ./data/vocab_matrix.rds
+  ccre: ./data_ccre
+aliases:
+  B: Naive B
+  CD14mono: CD14 Mono
+  CD4naiveT: CD4 Naive
+  CD4T: CD4 TEM
+  CD8T: CD8 Naive
+  NK: NK
